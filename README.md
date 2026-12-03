@@ -1,8 +1,8 @@
 ## Hello
 
-I'm Toastfem (Toast), and I make mods of games that I like.
+I'm Toastfem (Toast), and I make mods for games that I like.
 
-I'm currently working on a mod for Minecraft beta 1.7.3!
+I'm currently working on a [mod](https://github.com/Toastfem/ToastBackport) for Minecraft Beta 1.7.3!
 
 They/Them
 
